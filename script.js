@@ -17,6 +17,14 @@ button.addEventListener("click", () => {
   createGrid(numSquares);
 });
 
+function getRandomColor() {
+  const r = Math.floor(Math.random() * 256);
+  const g = Math.floor(Math.random() * 256);
+  const b = Math.floor(Math.random() * 256);
+
+  return `rgb(${r}, ${g}, ${b})`;
+}
+
 function createGrid(gridSize) {
   for (let i = 0; i < gridSize ** 2; i++) {
     const div = document.createElement("div");
@@ -27,7 +35,7 @@ function createGrid(gridSize) {
     container.appendChild(div);
 
     div.addEventListener("mouseenter", () => {
-      div.classList.add("square-hover");
+      div.style.backgroundColor = getRandomColor();
     });
   }
 }
