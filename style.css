@@ -19,3 +19,7 @@ body {
   height: 6.25%;
   aspect-ratio: 1 / 1;
 }
+
+.square-hover {
+  background-color: gray;
+}

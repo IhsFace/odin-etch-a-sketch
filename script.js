@@ -5,4 +5,8 @@ for (let i = 0; i < 256; i++) {
 
   div.classList.add("square");
   container.appendChild(div);
+
+  div.addEventListener("mouseenter", () => {
+    div.classList.add("square-hover");
+  });
 }
