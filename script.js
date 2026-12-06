@@ -2,6 +2,7 @@ const container = document.querySelector("#container");
 const button = document.querySelector("#grid-size");
 
 let numSquares = 16;
+let opacity = 1;
 
 button.addEventListener("click", () => {
   do {
@@ -36,6 +37,11 @@ function createGrid(gridSize) {
 
     div.addEventListener("mouseenter", () => {
       div.style.backgroundColor = getRandomColor();
+      div.style.opacity = opacity;
+
+      if (opacity > 0) {
+        opacity -= 0.1;
+      }
     });
   }
 }
